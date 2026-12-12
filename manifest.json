@@ -1,0 +1,15 @@
+{
+  "name": "Gym · Seguiment d'entrenaments",
+  "short_name": "Gym",
+  "description": "Rutines, entrenaments, sensacions i fotos de progrés.",
+  "lang": "ca",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F0D0E",
+  "theme_color": "#D63D44",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
